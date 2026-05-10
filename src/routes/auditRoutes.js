@@ -1,3 +1,8 @@
+/**
+ * @file routes/auditRoutes.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const express = require('express');
 const router = express.Router();
 const auditController = require('../controllers/auditController');

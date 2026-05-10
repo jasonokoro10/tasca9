@@ -1,3 +1,8 @@
+/**
+ * @file models/Task.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const mongoose = require('mongoose');
 
 const taskSchema = new mongoose.Schema({

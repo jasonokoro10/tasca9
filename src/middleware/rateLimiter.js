@@ -1,3 +1,8 @@
+/**
+ * @file middleware/rateLimiter.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const rateLimit = require('express-rate-limit');
 const jwtService = require('../services/jwtService');
 

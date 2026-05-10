@@ -1,3 +1,8 @@
+/**
+ * @file models/Permission.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const mongoose = require('mongoose');
 
 const permissionSchema = new mongoose.Schema({

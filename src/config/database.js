@@ -1,3 +1,8 @@
+/**
+ * @file config/database.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const mongoose = require('mongoose');
 require('dotenv').config();
 

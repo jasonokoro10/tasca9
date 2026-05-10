@@ -1,3 +1,8 @@
+/**
+ * @file config/redis.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const Redis = require('ioredis');
 require('dotenv').config();
 

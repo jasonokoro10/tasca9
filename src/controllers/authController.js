@@ -1,3 +1,8 @@
+/**
+ * @file controllers/authController.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const jwtService = require('../services/jwtService');
 const User = require('../models/User');
 const PasswordReset = require('../models/PasswordReset');

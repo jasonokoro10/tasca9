@@ -1,3 +1,8 @@
+/**
+ * @file models/PasswordReset.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const mongoose = require('mongoose');
 
 const passwordResetSchema = new mongoose.Schema({

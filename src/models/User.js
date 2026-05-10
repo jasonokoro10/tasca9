@@ -1,3 +1,8 @@
+/**
+ * @file models/User.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const mongoose = require('mongoose');
 const bcrypt = require('bcryptjs');
 

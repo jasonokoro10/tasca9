@@ -1,3 +1,8 @@
+/**
+ * @file models/AuditLog.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const mongoose = require('mongoose');
 
 const auditLogSchema = new mongoose.Schema({

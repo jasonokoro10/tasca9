@@ -1,3 +1,8 @@
+/**
+ * @file routes/roleRoutes.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const express = require('express');
 const router = express.Router();
 const roleController = require('../controllers/roleController');

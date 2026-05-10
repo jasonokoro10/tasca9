@@ -1,3 +1,8 @@
+/**
+ * @file routes/userRoutes.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const express = require('express');
 const router = express.Router();
 const userController = require('../controllers/userController');

@@ -1,3 +1,8 @@
+/**
+ * @file controllers/delegationController.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const delegationService = require('../services/delegationService');
 const DelegatedPermission = require('../models/DelegatedPermission');
 const Permission = require('../models/Permission');

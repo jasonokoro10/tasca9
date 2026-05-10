@@ -1,3 +1,8 @@
+/**
+ * @file middleware/roleMiddleware.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const permissionService = require('../services/permissionService');
 const User = require('../models/User');
 

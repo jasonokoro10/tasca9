@@ -1,3 +1,8 @@
+/**
+ * @file services/permissionService.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const Role = require('../models/Role');
 
 /**

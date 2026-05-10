@@ -1,3 +1,8 @@
+/**
+ * @file middleware/authMiddleware.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const jwtService = require('../services/jwtService');
 
 /**

@@ -1,3 +1,8 @@
+/**
+ * @file services/jwtService.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const jwt = require('jsonwebtoken');
 const TokenBlacklist = require('../models/TokenBlacklist');
 require('dotenv').config();

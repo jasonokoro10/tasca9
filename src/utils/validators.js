@@ -1,3 +1,8 @@
+/**
+ * @file utils/validators.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const { body, validationResult } = require('express-validator');
 
 /**

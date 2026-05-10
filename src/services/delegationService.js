@@ -1,3 +1,8 @@
+/**
+ * @file services/delegationService.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const DelegatedPermission = require('../models/DelegatedPermission');
 const User = require('../models/User');
 const cron = require('node-cron');

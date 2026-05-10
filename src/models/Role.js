@@ -1,3 +1,8 @@
+/**
+ * @file models/Role.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const mongoose = require('mongoose');
 
 const roleSchema = new mongoose.Schema({

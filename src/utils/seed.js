@@ -1,3 +1,8 @@
+/**
+ * @file utils/seed.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const mongoose = require('mongoose');
 const Role = require('../models/Role');
 const Permission = require('../models/Permission');

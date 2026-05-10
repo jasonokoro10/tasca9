@@ -1,3 +1,8 @@
+/**
+ * @file controllers/permissionController.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const Permission = require('../models/Permission');
 
 const getAll = async (req, res) => {

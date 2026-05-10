@@ -1,3 +1,8 @@
+/**
+ * @file services/emailService.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const nodemailer = require('nodemailer');
 
 const transporter = nodemailer.createTransport({

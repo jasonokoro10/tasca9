@@ -1,3 +1,8 @@
+/**
+ * @file middleware/auditMiddleware.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const auditService = require('../services/auditService');
 
 /**

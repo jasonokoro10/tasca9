@@ -1,3 +1,8 @@
+/**
+ * @file models/TokenBlacklist.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const mongoose = require('mongoose');
 
 const tokenBlacklistSchema = new mongoose.Schema({

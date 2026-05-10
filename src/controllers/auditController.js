@@ -1,3 +1,8 @@
+/**
+ * @file controllers/auditController.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const AuditLog = require('../models/AuditLog');
 const auditService = require('../services/auditService');
 

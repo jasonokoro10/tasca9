@@ -1,3 +1,8 @@
+/**
+ * @file controllers/userController.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const User = require('../models/User');
 
 const getAll = async (req, res) => {

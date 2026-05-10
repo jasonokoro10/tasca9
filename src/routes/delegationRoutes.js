@@ -1,3 +1,8 @@
+/**
+ * @file routes/delegationRoutes.js
+ * @description Modulo documentado para Tasca 9.
+ */
+
 const express = require('express');
 const router = express.Router();
 const delegationController = require('../controllers/delegationController');
